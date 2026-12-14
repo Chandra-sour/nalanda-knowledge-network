@@ -1,0 +1,13 @@
+﻿streamlit
+networkx
+pandas
+numpy
+pyvis
+plotly
+matplotlib
+seaborn
+scikit-learn
+spacy
+folium
+streamlit-folium
+openpyxl
