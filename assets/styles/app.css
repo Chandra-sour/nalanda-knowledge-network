@@ -1,0 +1,108 @@
+:root {
+    --ink: #2b2118;
+    --muted: #6b5b4b;
+    --paper: #fffaf0;
+    --card: #fffdf8;
+    --line: #d9c9ad;
+    --terra: #b4532a;
+    --gold: #c8912b;
+    --teal: #2f7a6a;
+    --blue: #3b6ea5;
+    --violet: #6b4c9a;
+}
+
+.stApp {
+    background: linear-gradient(180deg, #fff9ec 0%, #f7efe0 55%, #f4ead8 100%);
+    color: var(--ink);
+}
+
+.block-container {
+    padding-top: 2.1rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 0.01em;
+}
+
+h1 { color: #6d2f1b; font-size: 2.35rem !important; }
+h2 { color: #7a4a22; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+h3 { color: #4b3828; }
+
+p, li, td, th, .stMarkdown, .stDataFrame {
+    font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+.nk-hero {
+    background: linear-gradient(115deg, rgba(109,47,27,0.96), rgba(126,82,32,0.9) 55%, rgba(47,122,106,0.92));
+    color: #fff8e8;
+    padding: 2rem 2.2rem;
+    border-radius: 14px;
+    border: 1px solid #a8793d;
+    box-shadow: 0 10px 28px rgba(59,36,18,0.22);
+    margin-bottom: 1.4rem;
+}
+
+.nk-hero p { color: #f7e7cd; font-size: 1.05rem; margin-bottom: 0; }
+
+.nk-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.05rem 1.15rem;
+    box-shadow: 0 3px 12px rgba(80,55,25,0.08);
+    height: 100%;
+}
+
+.nk-card h3 { margin-top: 0; font-size: 1.05rem; color: var(--terra); }
+.nk-card .nk-value { font-size: 1.9rem; font-weight: 700; color: #6d2f1b; }
+
+.nk-note {
+    background: #f2e7d2;
+    border-left: 4px solid var(--gold);
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    color: #4b3828;
+    margin: 0.8rem 0;
+}
+
+.nk-warning {
+    background: #fbe9e7;
+    border-left: 4px solid #c62828;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    color: #5d2520;
+    margin: 0.8rem 0;
+}
+
+.nk-badge {
+    display: inline-block;
+    padding: 0.16rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #fff;
+    margin-right: 0.25rem;
+}
+
+.stSidebar {
+    background: linear-gradient(180deg, #f6ead4 0%, #efe0c7 100%);
+    border-right: 1px solid var(--line);
+}
+
+.sidebar .sidebar-content { padding-top: 1rem; }
+
+.stButton > button {
+    background: #7a4a22;
+    color: #fff9ec;
+    border: 1px solid #5e3618;
+    border-radius: 8px;
+}
+
+.stButton > button:hover { background: #9a5b28; color: #fff; }
+
+div[data-testid="stMetricValue"] { color: #6d2f1b; }
+
+footer { visibility: hidden; }
